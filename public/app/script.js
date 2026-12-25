@@ -131,14 +131,86 @@ const numberItems = [
 ];
 
 const shapeItems = [
-  { id: "circle", name: "Circle", visual: "🔴", color: "#ef5350" },
-  { id: "square", name: "Square", visual: "⬛", color: "#424242" },
-  { id: "triangle", name: "Triangle", visual: "🔺", color: "#7e57c2" },
-  { id: "rectangle", name: "Rectangle", visual: "▭", color: "#42a5f5" },
-  { id: "star", name: "Star", visual: "⭐", color: "#ffca28" },
-  { id: "heart", name: "Heart", visual: "❤️", color: "#e91e63" },
-  { id: "diamond", name: "Diamond", visual: "💠", color: "#00bcd4" },
-  { id: "oval", name: "Oval", visual: "椭", color: "#ff9800" },
+  {
+    id: "circle",
+    name: "Circle",
+    nepaliName: "वृत्त",
+    color: "#ef5350",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="#ef5350" stroke="#b71c1c" stroke-width="5"/></svg>',
+  },
+  {
+    id: "square",
+    name: "Square",
+    nepaliName: "वर्ग",
+    color: "#42a5f5",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><rect x="14" y="14" width="72" height="72" rx="10" fill="#42a5f5" stroke="#1565c0" stroke-width="5"/></svg>',
+  },
+  {
+    id: "triangle",
+    name: "Triangle",
+    nepaliName: "त्रिभुज",
+    color: "#ab47bc",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><polygon points="50,12 88,84 12,84" fill="#ab47bc" stroke="#6a1b9a" stroke-width="5" stroke-linejoin="round"/></svg>',
+  },
+  {
+    id: "rectangle",
+    name: "Rectangle",
+    nepaliName: "आयत",
+    color: "#26a69a",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><rect x="8" y="24" width="84" height="52" rx="8" fill="#26a69a" stroke="#00695c" stroke-width="5"/></svg>',
+  },
+  {
+    id: "star",
+    name: "Star",
+    nepaliName: "तारा",
+    color: "#ffca28",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><polygon points="50,10 61,36 90,38 68,57 75,86 50,70 25,86 32,57 10,38 39,36" fill="#ffca28" stroke="#f57f17" stroke-width="5" stroke-linejoin="round"/></svg>',
+  },
+  {
+    id: "heart",
+    name: "Heart",
+    nepaliName: "मुटु",
+    color: "#ec407a",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><path d="M50 85 C20 65 10 45 10 30 A20 20 0 0 1 50 24 A20 20 0 0 1 90 30 C90 45 80 65 50 85 Z" fill="#ec407a" stroke="#ad1457" stroke-width="5" stroke-linejoin="round"/></svg>',
+  },
+  {
+    id: "diamond",
+    name: "Diamond",
+    nepaliName: "हीरा",
+    color: "#29b6f6",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><polygon points="50,10 86,50 50,90 14,50" fill="#29b6f6" stroke="#0277bd" stroke-width="5" stroke-linejoin="round"/></svg>',
+  },
+  {
+    id: "oval",
+    name: "Oval",
+    nepaliName: "अण्डाकार",
+    color: "#ff9800",
+    svg: '<svg viewBox="0 0 100 100" class="shape-svg" aria-hidden="true"><ellipse cx="50" cy="50" rx="40" ry="27" fill="#ff9800" stroke="#e65100" stroke-width="5"/></svg>',
+  },
+];
+
+const colorItems = [
+  { id: "red", name: "Red", nepaliName: "रातो", hex: "#ef4444", visual: "🍎", objectName: "Apple" },
+  { id: "blue", name: "Blue", nepaliName: "नीलो", hex: "#3b82f6", visual: "🐳", objectName: "Whale" },
+  { id: "yellow", name: "Yellow", nepaliName: "पहेंलो", hex: "#facc15", visual: "🍌", objectName: "Banana" },
+  { id: "green", name: "Green", nepaliName: "हरियो", hex: "#22c55e", visual: "🐸", objectName: "Frog" },
+  { id: "orange", name: "Orange", nepaliName: "सुन्तला", hex: "#f97316", visual: "🍊", objectName: "Orange" },
+  { id: "purple", name: "Purple", nepaliName: "बैजनी", hex: "#a855f7", visual: "🍇", objectName: "Grapes" },
+  { id: "pink", name: "Pink", nepaliName: "गुलाबी", hex: "#ec4899", visual: "🌸", objectName: "Flower" },
+  { id: "brown", name: "Brown", nepaliName: "खैरो", hex: "#8d6e63", visual: "🐻", objectName: "Bear" },
+];
+
+const animalItems = [
+  { id: "cat", name: "Cat", nepaliName: "बिरालो", visual: "🐱", soundText: "Meow!", nepaliSound: "म्याउँ", tone: [720, 520, 0.25] },
+  { id: "dog", name: "Dog", nepaliName: "कुकुर", visual: "🐶", soundText: "Woof woof!", nepaliSound: "भौं भौं", tone: [260, 340, 0.14] },
+  { id: "cow", name: "Cow", nepaliName: "गाई", visual: "🐄", soundText: "Mooo!", nepaliSound: "बाँ", tone: [160, 145, 0.45] },
+  { id: "duck", name: "Duck", nepaliName: "हाँस", visual: "🦆", soundText: "Quack quack!", nepaliSound: "क्वाँक क्वाँक", tone: [520, 460, 0.12] },
+  { id: "lion", name: "Lion", nepaliName: "सिंह", visual: "🦁", soundText: "Roar!", nepaliSound: "गर्जन", tone: [140, 100, 0.4] },
+  { id: "frog", name: "Frog", nepaliName: "भ्यागुता", visual: "🐸", soundText: "Ribbit!", nepaliSound: "ट्यार्र", tone: [320, 620, 0.12] },
+  { id: "sheep", name: "Sheep", nepaliName: "भेडा", visual: "🐑", soundText: "Baa baa!", nepaliSound: "म्याँ", tone: [390, 370, 0.28] },
+  { id: "rooster", name: "Rooster", nepaliName: "भाले", visual: "🐓", soundText: "Cock-a-doodle-doo!", nepaliSound: "कुखुरी काँ", tone: [580, 760, 0.18] },
+  { id: "pig", name: "Pig", nepaliName: "सुँगुर", visual: "🐷", soundText: "Oink oink!", nepaliSound: "घुर्र", tone: [240, 290, 0.15] },
+  { id: "elephant", name: "Elephant", nepaliName: "हात्ती", visual: "🐘", soundText: "Pawoo!", nepaliSound: "च्याँ", tone: [460, 680, 0.35] },
 ];
 
 const englishWords = [
@@ -180,11 +252,15 @@ const MODULES = [
   { id: "english", label: "English Alphabet", sub: "A – Z", emoji: "🔤", color: "#e3f2ff" },
   { id: "nepali", label: "नेपाली वर्णमाला", sub: "क, ख, ग…", emoji: "🕉️", color: "#ffe9f3" },
   { id: "numbers", label: "Numbers 1–10", sub: "Count with me", emoji: "🔢", color: "#e8fbef" },
+  { id: "colors", label: "Colors", sub: "Red • Blue • रातो", emoji: "🎨", color: "#fff2e6" },
+  { id: "animals", label: "Animals & Sounds", sub: "Moo • Meow • भौं", emoji: "🦁", color: "#eafbe7" },
+  { id: "shapes", label: "Shapes", sub: "Fun shapes to learn", emoji: "🔶", color: "#fff0f5" },
   { id: "match", label: "Match the Following", sub: "Tap two friends", emoji: "🧩", color: "#f3ecff" },
+  { id: "memory", label: "Memory Flip", sub: "Find matching pairs", emoji: "🃏", color: "#e6f4ff" },
   { id: "ewords", label: "English Three-Letter Words", sub: "cat • dog • sun", emoji: "📖", color: "#fff6d6" },
   { id: "nwords", label: "Beginner Nepali Words", sub: "घर • कलम • पानी", emoji: "📚", color: "#e6fbfa" },
+  { id: "draw", label: "Coloring Pad", sub: "Draw & stamp!", emoji: "🖍️", color: "#fce8ff" },
   { id: "solar", label: "Solar System", sub: "Sun, Moon & planets", emoji: "🪐", color: "#e9e6ff" },
-  { id: "shapes", label: "Shapes", sub: "Fun shapes to learn", emoji: "🔺", color: "#fff0f5" },
   { id: "settings", label: "Parent Settings", sub: "Hold to open", emoji: "⚙️", color: "#efefef" },
 ];
 
@@ -213,11 +289,13 @@ const appState = {
   game: {}, // scratch space for the active game
 };
 
+const NEW_MODULE_IDS = ["colors", "animals", "memory", "draw", "solar"];
+
 function saveProgress() {
   try {
     localStorage.setItem(
       "littleLearners",
-      JSON.stringify({ stars: appState.stars, settings: appState.settings })
+      JSON.stringify({ schemaVersion: 2, stars: appState.stars, settings: appState.settings })
     );
   } catch (e) {
     /* storage unavailable — keep playing in memory */
@@ -233,6 +311,13 @@ function loadProgress() {
     if (data.settings) appState.settings = { ...DEFAULT_SETTINGS, ...data.settings };
     if (!Array.isArray(appState.settings.enabledModules)) {
       appState.settings.enabledModules = DEFAULT_SETTINGS.enabledModules.slice();
+    } else if ((data.schemaVersion || 1) < 2) {
+      NEW_MODULE_IDS.forEach((id) => {
+        if (!appState.settings.enabledModules.includes(id)) {
+          appState.settings.enabledModules.push(id);
+        }
+      });
+      saveProgress();
     }
     // new games added in later versions should show up automatically
     const known = Array.isArray(data.settings && data.settings.knownModules) ? data.settings.knownModules : [];
@@ -321,13 +406,34 @@ function confetti() {
   const layer = document.getElementById("confetti");
   if (!layer) return;
   const bits = ["⭐", "🎉", "✨", "🌈", "🎈"];
-  for (let i = 0; i < 14; i++) {
+  for (let i = 0; i < 16; i++) {
     const b = document.createElement("i");
     b.textContent = randomOf(bits);
     b.style.left = Math.random() * 96 + "vw";
     b.style.animationDelay = Math.random() * 0.4 + "s";
     layer.appendChild(b);
     setTimeout(() => b.remove(), 2200);
+  }
+}
+
+function starBurst(originEl) {
+  if (!originEl || !originEl.getBoundingClientRect) return;
+  const rect = originEl.getBoundingClientRect();
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+  const icons = ["⭐", "✨", "🌟", "💫"];
+  for (let i = 0; i < 7; i++) {
+    const p = document.createElement("span");
+    p.className = "star-burst";
+    p.textContent = icons[i % icons.length];
+    const angle = (Math.PI * 2 * i) / 7 + (Math.random() - 0.5) * 0.4;
+    const dist = 46 + Math.random() * 44;
+    p.style.left = cx + "px";
+    p.style.top = cy + "px";
+    p.style.setProperty("--tx", Math.round(Math.cos(angle) * dist) + "px");
+    p.style.setProperty("--ty", Math.round(Math.sin(angle) * dist) + "px");
+    document.body.appendChild(p);
+    setTimeout(() => p.remove(), 850);
   }
 }
 
@@ -554,6 +660,11 @@ function renderShell(title, options) {
   score.setAttribute("aria-label", "Stars earned: " + appState.stars);
   bar.appendChild(score);
 
+  const fs = fullscreenButton();
+  fs.textContent = (document.fullscreenElement || document.webkitFullscreenElement) ? "⛶" : "⛶";
+  fs.title = "Full Screen";
+  bar.appendChild(fs);
+
   root.appendChild(bar);
 
   const content = el("div", "content");
@@ -604,11 +715,12 @@ function progressBar(done, total) {
 function praise() { return randomOf(PRAISE); }
 function gentle() { return randomOf(GENTLE); }
 
-function celebrateCorrect(box, message) {
+function celebrateCorrect(box, message, originEl) {
   playSuccessSound();
   addStar(1);
   showFeedback(box, message || praise());
   confetti();
+  if (originEl) starBurst(originEl);
 }
 
 function gentleWrong(box, message) {
@@ -692,6 +804,7 @@ function createCanvasWritingBoard(guideText, options) {
 
   window.addEventListener("resize", resize);
   setTimeout(resize, 30);
+  setTimeout(resize, 320);
 
   return {
     element: wrap,
@@ -1101,6 +1214,7 @@ function createDotTraceBoard(text, options) {
   canvas.addEventListener("touchstart", (e) => e.preventDefault(), { passive: false });
   window.addEventListener("resize", resize);
   setTimeout(() => { resize(); }, 30);
+  setTimeout(() => { resize(); }, 320);
   raf = window.requestAnimationFrame(draw);
 
   return {
@@ -1176,6 +1290,7 @@ function buildTraceScreen(content, config) {
   const guideText = config.guideOf(item);
 
   const panel = el("div", "panel");
+  panel.appendChild(tracePicker(config, state.traceIndex % config.items.length));
 
   const styleRow = el("div", "modes");
   [
@@ -1383,10 +1498,31 @@ function buildChoiceGrid(items, renderItem, onPick, ariaOf) {
    8. HOME SCREEN
    --------------------------------------------------------- */
 
+const MASCOT_LINES = [
+  "Hi friend! Pick a fun game! 🎈",
+  "You are a superstar! ⭐",
+  "Let's learn together! 🌈",
+  "Tap any card to play! 🧩",
+];
+
 function renderHome() {
   const content = renderShell("Little Learners", { isHome: true });
 
   const hero = el("div", "hero");
+  const mascotWrap = el("div", "hero-mascot-wrap");
+  const mascot = el("button", "hero-mascot", "🧸");
+  mascot.setAttribute("aria-label", "Tap Buddy the Bear for a friendly greeting");
+  const bubble = el("div", "hero-bubble", esc(MASCOT_LINES[0]));
+  mascot.addEventListener("click", () => {
+    const line = randomOf(MASCOT_LINES);
+    bubble.textContent = line;
+    playPopSound(Math.floor(Math.random() * 6));
+    starBurst(mascot);
+    speakEnglish(line.replace(/[^\w\s!.,]/g, ""));
+  });
+  mascotWrap.appendChild(mascot);
+  mascotWrap.appendChild(bubble);
+  hero.appendChild(mascotWrap);
   hero.appendChild(el("h2", "", "Let's learn and play! 🎈"));
   hero.appendChild(el("p", "", "Pick an activity below · कुनै एक खेल छान्नुहोस्"));
   content.appendChild(hero);
@@ -1395,10 +1531,11 @@ function renderHome() {
   const enabled = appState.settings.enabledModules;
   MODULES.forEach((m) => {
     if (m.id !== "settings" && !enabled.includes(m.id)) return;
-    const tile = el("button", "tile",
+    const tile = el("button", "tile" + (m.id === "settings" ? " tile-settings" : ""),
       '<span class="emoji" aria-hidden="true">' + m.emoji + "</span>" +
-      "<span>" + esc(m.label) + "</span>" +
-      "<small>" + esc(m.sub) + "</small>");
+      (m.id === "settings"
+        ? "<span>" + esc(m.label) + " <small>(" + esc(m.sub) + ")</small></span>"
+        : "<span>" + esc(m.label) + "</span><small>" + esc(m.sub) + "</small>"));
     tile.style.background = m.color;
     tile.setAttribute("aria-label", "Open " + m.label);
     if (m.id === "settings") {
@@ -1808,14 +1945,49 @@ function renderNumberGame() {
    12.1 GAME 5.5 — SHAPES
    --------------------------------------------------------- */
 
+const SHAPE_MODES = [
+  { id: "learn", label: "Learn" },
+  { id: "find", label: "Find" },
+];
+
 function renderShapesGame() {
   const rerender = renderShapesGame;
   const state = appState.game;
+  if (!state.mode) state.mode = "find";
+  if (typeof state.index !== "number") state.index = 0;
   if (!state.round) state.round = 0;
 
   const content = renderShell("Shapes", {
-    onRestart: () => { appState.game = {}; rerender(); },
+    onRestart: () => { appState.game = { mode: state.mode }; rerender(); },
   });
+  content.appendChild(modesBar(SHAPE_MODES, state.mode, (id) => { state.mode = id; rerender(); }));
+
+  if (state.mode === "learn") {
+    const item = shapeItems[state.index % shapeItems.length];
+    const panel = el("div", "panel");
+    const split = el("div", "split");
+    split.appendChild(el("div", "target-box", item.svg.replace('class="shape-svg"', 'class="shape-svg big-svg"')));
+    split.appendChild(el("div", "target-box",
+      '<div class="label" style="font-size:2rem">' + esc(item.name) + "</div>" +
+      '<div class="sub" style="font-size:1.3rem">' + esc(item.nepaliName) + "</div>"));
+    panel.appendChild(split);
+
+    const row = el("div", "row");
+    row.appendChild(speakerButton("Say shape", () => speakBoth(item.name, item.nepaliName)));
+    const prev = el("button", "btn ghost", "⬅️ Back");
+    prev.setAttribute("aria-label", "Previous shape");
+    prev.addEventListener("click", () => { state.index = (state.index - 1 + shapeItems.length) % shapeItems.length; rerender(); });
+    const next = el("button", "btn", "➡️ Next");
+    next.setAttribute("aria-label", "Next shape");
+    next.addEventListener("click", () => { state.index = (state.index + 1) % shapeItems.length; rerender(); });
+    row.appendChild(prev);
+    row.appendChild(next);
+    panel.appendChild(row);
+    panel.appendChild(progressBar(state.index + 1, shapeItems.length));
+    content.appendChild(panel);
+    speakBoth(item.name, item.nepaliName);
+    return;
+  }
 
   const target = randomOf(shapeItems);
   const distractorCount = Math.max(5, choiceCount() + 3);
@@ -1826,9 +1998,10 @@ function renderShapesGame() {
 
   const split = el("div", "split");
   const targetBox = el("div", "target-box",
-    '<div class="big" aria-hidden="true" style="font-size:4rem">' + target.visual + "</div>" +
-    '<div class="label">' + esc(target.name) + "</div>");
-  const listen = speakerButton("Say it", () => speakEnglish(target.name));
+    target.svg.replace('class="shape-svg"', 'class="shape-svg big-svg"') +
+    '<div class="label">' + esc(target.name) + "</div>" +
+    '<div class="sub">' + esc(target.nepaliName) + "</div>");
+  const listen = speakerButton("Say it", () => speakBoth(target.name, target.nepaliName));
   targetBox.appendChild(listen);
   split.appendChild(targetBox);
 
@@ -1837,14 +2010,14 @@ function renderShapesGame() {
 
   const grid = buildChoiceGrid(
     options,
-    (o) => '<span aria-hidden="true" style="font-size:3rem">' + o.visual + "</span>",
+    (o) => o.svg,
     (o, btn) => {
       if (solved) return;
       if (o.id === target.id) {
         solved = true;
         btn.classList.add("correct");
-        celebrateCorrect(box, praise());
-        speakEnglish(target.name);
+        celebrateCorrect(box, praise(), btn);
+        speakBoth(target.name, target.nepaliName);
         state.round += 1;
         setTimeout(rerender, 1500);
       } else {
@@ -2565,6 +2738,478 @@ function solarOrder(panel, state, rerender) {
 }
 
 /* ---------------------------------------------------------
+   14b. NEW MODULES: COLORS, ANIMALS, MEMORY FLIP, DRAWING PAD
+   --------------------------------------------------------- */
+
+const COLOR_MODES = [
+  { id: "learn", label: "Learn" },
+  { id: "find", label: "Find" },
+  { id: "match", label: "Match" },
+];
+
+function renderColorsGame() {
+  const rerender = renderColorsGame;
+  const state = appState.game;
+  if (!state.mode) state.mode = "learn";
+  if (typeof state.index !== "number") state.index = 0;
+
+  const content = renderShell("Colors", {
+    onRestart: () => { appState.game = { mode: state.mode }; rerender(); },
+  });
+  content.appendChild(modesBar(COLOR_MODES, state.mode, (id) => { state.mode = id; rerender(); }));
+
+  const item = colorItems[state.index % colorItems.length];
+
+  if (state.mode === "learn") {
+    const panel = el("div", "panel");
+    const split = el("div", "split");
+    split.appendChild(el("div", "target-box",
+      '<span class="color-swatch big-swatch" style="background:' + item.hex + '"></span>'));
+    split.appendChild(el("div", "target-box",
+      '<div class="big" aria-hidden="true">' + item.visual + "</div>" +
+      '<div class="label">' + esc(item.name) + " · " + esc(item.objectName) + "</div>" +
+      '<div class="sub">' + esc(item.nepaliName) + "</div>"));
+    panel.appendChild(split);
+
+    const row = el("div", "row");
+    row.appendChild(speakerButton("Say color", () => speakBoth(item.name, item.nepaliName)));
+    const prev = el("button", "btn ghost", "⬅️ Back");
+    prev.setAttribute("aria-label", "Previous color");
+    prev.addEventListener("click", () => { state.index = (state.index - 1 + colorItems.length) % colorItems.length; rerender(); });
+    const next = el("button", "btn", "➡️ Next");
+    next.setAttribute("aria-label", "Next color");
+    next.addEventListener("click", () => { state.index = (state.index + 1) % colorItems.length; rerender(); });
+    row.appendChild(prev);
+    row.appendChild(next);
+    panel.appendChild(row);
+    panel.appendChild(progressBar(state.index + 1, colorItems.length));
+    content.appendChild(panel);
+    speakBoth(item.name, item.nepaliName);
+    return;
+  }
+
+  const target = randomOf(colorItems);
+  const options = buildChoices(colorItems, target, (c) => c.id);
+  const panel = el("div", "panel");
+  const isMatch = state.mode === "match";
+  panel.appendChild(el("div", "prompt",
+    isMatch
+      ? 'Which color matches <span aria-hidden="true">' + target.visual + "</span> <b>" + esc(target.objectName) + "</b>?"
+      : "Tap the color <b>" + esc(target.name) + "</b>!"));
+
+  const row = el("div", "row");
+  row.appendChild(speakerButton("Hear color", () => speakBoth(target.name, target.nepaliName)));
+  panel.appendChild(row);
+
+  const box = feedbackBox();
+  let solved = false;
+  panel.appendChild(buildChoiceGrid(
+    options,
+    (c) => '<span class="color-swatch" style="background:' + c.hex + '"></span>',
+    (c, btn) => {
+      if (solved) return;
+      if (c.id === target.id) {
+        solved = true;
+        btn.classList.add("correct");
+        celebrateCorrect(box, praise(), btn);
+        speakBoth(target.name, target.nepaliName);
+        setTimeout(rerender, 1400);
+      } else {
+        btn.classList.add("wrong");
+        setTimeout(() => btn.classList.remove("wrong"), 500);
+        gentleWrong(box);
+      }
+    },
+    (c) => c.name
+  ));
+  panel.appendChild(box);
+  content.appendChild(panel);
+  speakEnglish(isMatch ? target.objectName : "Find " + target.name);
+}
+
+const ANIMAL_MODES = [
+  { id: "explore", label: "Explore" },
+  { id: "listen", label: "Listen" },
+  { id: "find", label: "Find" },
+];
+
+function playAnimalSound(animal) {
+  if (!animal || !animal.tone) return;
+  const [f1, f2, dur] = animal.tone;
+  tone(f1, 0, dur, 0.16);
+  tone(f2, dur * 0.7, dur, 0.14);
+}
+
+function renderAnimalsGame() {
+  const rerender = renderAnimalsGame;
+  const state = appState.game;
+  if (!state.mode) state.mode = "explore";
+
+  const content = renderShell("Animals & Sounds", {
+    onRestart: () => { appState.game = { mode: state.mode }; rerender(); },
+  });
+  content.appendChild(modesBar(ANIMAL_MODES, state.mode, (id) => { state.mode = id; rerender(); }));
+
+  if (state.mode === "explore") {
+    const panel = el("div", "panel");
+    panel.appendChild(el("div", "prompt", "Tap an animal to hear its sound!"));
+    const box = feedbackBox();
+    const grid = buildChoiceGrid(
+      animalItems,
+      (a) => '<span aria-hidden="true">' + a.visual + '</span><span class="cap">' + esc(a.name) + " · " + esc(a.nepaliName) + "</span>",
+      (a, btn) => {
+        playAnimalSound(a);
+        starBurst(btn);
+        showFeedback(box, a.name + " says " + a.soundText + " (" + a.nepaliSound + ")", true);
+        speakBoth(a.name + " says " + a.soundText, a.nepaliName);
+      },
+      (a) => a.name
+    );
+    panel.appendChild(grid);
+    panel.appendChild(box);
+    content.appendChild(panel);
+    return;
+  }
+
+  const target = randomOf(animalItems);
+  const options = buildChoices(animalItems, target, (a) => a.id);
+  const panel = el("div", "panel");
+  const isListen = state.mode === "listen";
+  panel.appendChild(el("div", "prompt",
+    isListen ? "🔈 Which animal says <b>" + esc(target.soundText) + "</b>?" : "Find the <b>" + esc(target.name) + "</b>!"));
+
+  const row = el("div", "row");
+  row.appendChild(speakerButton("Hear it", () => {
+    playAnimalSound(target);
+    speakBoth(isListen ? target.soundText : target.name, isListen ? target.nepaliSound : target.nepaliName);
+  }));
+  panel.appendChild(row);
+
+  const box = feedbackBox();
+  let solved = false;
+  panel.appendChild(buildChoiceGrid(
+    options,
+    (a) => '<span aria-hidden="true">' + a.visual + "</span>",
+    (a, btn) => {
+      if (solved) return;
+      if (a.id === target.id) {
+        solved = true;
+        btn.classList.add("correct");
+        playAnimalSound(target);
+        celebrateCorrect(box, praise() + " " + target.name + "!", btn);
+        speakBoth(target.name, target.nepaliName);
+        setTimeout(rerender, 1500);
+      } else {
+        btn.classList.add("wrong");
+        setTimeout(() => btn.classList.remove("wrong"), 500);
+        gentleWrong(box);
+      }
+    },
+    (a) => a.name
+  ));
+  panel.appendChild(box);
+  content.appendChild(panel);
+  setTimeout(() => {
+    playAnimalSound(target);
+    speakEnglish(isListen ? target.soundText : "Find the " + target.name);
+  }, 300);
+}
+
+function renderMemoryGame() {
+  const rerender = renderMemoryGame;
+  const state = appState.game;
+  const pairCount = appState.settings.difficulty === "hard" ? 6 : appState.settings.difficulty === "medium" ? 4 : 3;
+
+  if (!state.cards || state.pairCount !== pairCount) {
+    const pool = shuffle(objectItems.slice(0, 8).concat(animalItems.slice(0, 6))).slice(0, pairCount);
+    const deck = [];
+    pool.forEach((it) => {
+      deck.push({ uid: it.id + "-a", pairId: it.id, visual: it.visual, name: it.name });
+      deck.push({ uid: it.id + "-b", pairId: it.id, visual: it.visual, name: it.name });
+    });
+    state.cards = shuffle(deck);
+    state.flipped = [];
+    state.matched = [];
+    state.locked = false;
+    state.moves = 0;
+    state.pairCount = pairCount;
+  }
+
+  const content = renderShell("Memory Flip", {
+    onRestart: () => { appState.game = {}; rerender(); },
+  });
+
+  const panel = el("div", "panel");
+  panel.appendChild(el("div", "prompt", "Flip two cards to find matching friends!"));
+
+  if (state.matched.length === pairCount) {
+    const done = el("div", "celebrate",
+      '<div class="big">🏆</div><h2>' + praise() + " Found all " + pairCount + " pairs!</h2>");
+    const again = el("button", "btn green", "🔁 Play Again");
+    again.setAttribute("aria-label", "Play memory game again");
+    again.addEventListener("click", () => { appState.game = {}; rerender(); });
+    done.appendChild(again);
+    panel.appendChild(done);
+    content.appendChild(panel);
+    playCelebrateSound();
+    confetti();
+    speakEnglish("Awesome! You found all the pairs!");
+    return;
+  }
+
+  const box = feedbackBox();
+  const grid = el("div", "memory-grid");
+
+  state.cards.forEach((card, idx) => {
+    const isFlipped = state.flipped.includes(idx);
+    const isMatched = state.matched.includes(card.pairId);
+    const btn = el("button", "memory-card" + (isFlipped ? " is-flipped" : "") + (isMatched ? " is-matched" : ""));
+    btn.setAttribute("aria-label", isFlipped || isMatched ? card.name : "Hidden memory card");
+    btn.innerHTML =
+      '<div class="memory-card-inner">' +
+      '<div class="memory-face memory-back" aria-hidden="true">❓</div>' +
+      '<div class="memory-face memory-front" aria-hidden="true">' + card.visual + "</div>" +
+      "</div>";
+    btn.addEventListener("click", () => {
+      if (state.locked || isFlipped || isMatched) return;
+      playPopSound(idx);
+      state.flipped.push(idx);
+      if (state.flipped.length < 2) {
+        rerender();
+        return;
+      }
+      state.moves += 1;
+      const [i1, i2] = state.flipped;
+      const c1 = state.cards[i1];
+      const c2 = state.cards[i2];
+      if (c1.pairId === c2.pairId) {
+        state.matched.push(c1.pairId);
+        state.flipped = [];
+        addStar(1);
+        playSuccessSound();
+        confetti();
+        speakEnglish(c1.name);
+        rerender();
+      } else {
+        state.locked = true;
+        rerender();
+        setTimeout(() => {
+          state.flipped = [];
+          state.locked = false;
+          rerender();
+        }, 750);
+      }
+    });
+    grid.appendChild(btn);
+  });
+
+  panel.appendChild(grid);
+  panel.appendChild(progressBar(state.matched.length, pairCount));
+  panel.appendChild(el("p", "lock-note", "Pairs: " + state.matched.length + " / " + pairCount + " · Moves: " + state.moves));
+  panel.appendChild(box);
+  content.appendChild(panel);
+}
+
+const DRAW_COLORS = ["#ef4444", "#f97316", "#facc15", "#22c55e", "#3b82f6", "#a855f7", "#ec4899", "#3b2b1a"];
+const DRAW_STAMPS = ["⭐", "❤️", "🌸", "🦋", "🚗", "🌈"];
+const DRAW_SIZES = [6, 14, 24];
+
+function renderDrawingPad() {
+  const content = renderShell("Coloring Pad", {
+    onRestart: () => renderDrawingPad(),
+  });
+  const panel = el("div", "panel");
+  panel.appendChild(el("div", "prompt", "Pick a color or stamp and draw! 🖍️"));
+
+  let activeColor = DRAW_COLORS[0];
+  let activeSize = DRAW_SIZES[1];
+  let activeStamp = null;
+  const history = [];
+
+  const toolbar = el("div", "draw-toolbar");
+  const palette = el("div", "palette");
+  const swatchBtns = [];
+  DRAW_COLORS.forEach((hex) => {
+    const b = el("button", "swatch-btn");
+    b.style.background = hex;
+    b.setAttribute("aria-label", "Color " + hex);
+    b.setAttribute("aria-pressed", String(hex === activeColor && !activeStamp));
+    b.addEventListener("click", () => {
+      activeColor = hex;
+      activeStamp = null;
+      swatchBtns.forEach((x, i) => x.setAttribute("aria-pressed", String(DRAW_COLORS[i] === hex)));
+      stampBtns.forEach((x) => x.setAttribute("aria-pressed", "false"));
+      playPopSound(1);
+    });
+    swatchBtns.push(b);
+    palette.appendChild(b);
+  });
+  toolbar.appendChild(palette);
+
+  const sizes = el("div", "chips");
+  const sizeBtns = [];
+  DRAW_SIZES.forEach((sz) => {
+    const b = el("button", "size-btn");
+    b.setAttribute("aria-label", "Brush size " + sz);
+    b.setAttribute("aria-pressed", String(sz === activeSize));
+    const dot = el("span", "size-dot");
+    dot.style.width = Math.min(26, sz + 4) + "px";
+    dot.style.height = Math.min(26, sz + 4) + "px";
+    b.appendChild(dot);
+    b.addEventListener("click", () => {
+      activeSize = sz;
+      sizeBtns.forEach((x, i) => x.setAttribute("aria-pressed", String(DRAW_SIZES[i] === sz)));
+    });
+    sizeBtns.push(b);
+    sizes.appendChild(b);
+  });
+  toolbar.appendChild(sizes);
+  panel.appendChild(toolbar);
+
+  const wrap = el("div", "canvas-wrap");
+  const canvas = document.createElement("canvas");
+  canvas.setAttribute("aria-label", "Freehand coloring and stamp canvas");
+  wrap.appendChild(canvas);
+  panel.appendChild(wrap);
+
+  const stampBar = el("div", "stamp-bar");
+  const stampBtns = [];
+  DRAW_STAMPS.forEach((st) => {
+    const b = el("button", "stamp-btn", st);
+    b.setAttribute("aria-label", "Stamp " + st);
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => {
+      activeStamp = activeStamp === st ? null : st;
+      stampBtns.forEach((x, i) => x.setAttribute("aria-pressed", String(DRAW_STAMPS[i] === activeStamp)));
+      swatchBtns.forEach((x) => x.setAttribute("aria-pressed", activeStamp ? "false" : String(x.style.background === activeColor)));
+      playPopSound(3);
+    });
+    stampBtns.push(b);
+    stampBar.appendChild(b);
+  });
+  panel.appendChild(stampBar);
+
+  let ctx = null;
+  let drawing = false;
+  let last = null;
+
+  function resize() {
+    const rect = wrap.getBoundingClientRect();
+    const ratio = window.devicePixelRatio || 1;
+    const prev = ctx && canvas.width ? ctx.getImageData(0, 0, canvas.width, canvas.height) : null;
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    if (prev) { try { ctx.putImageData(prev, 0, 0); } catch (e) { /* ignore */ } }
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+  }
+
+  function pushHistory() {
+    if (!ctx || !canvas.width) return;
+    if (history.length >= 15) history.shift();
+    history.push(ctx.getImageData(0, 0, canvas.width, canvas.height));
+  }
+
+  function pos(e) {
+    const rect = canvas.getBoundingClientRect();
+    const ratio = window.devicePixelRatio || 1;
+    return { x: (e.clientX - rect.left) * ratio, y: (e.clientY - rect.top) * ratio };
+  }
+
+  canvas.addEventListener("pointerdown", (e) => {
+    e.preventDefault();
+    if (!ctx) resize();
+    pushHistory();
+    const p = pos(e);
+    const ratio = window.devicePixelRatio || 1;
+    if (activeStamp) {
+      ctx.save();
+      ctx.font = Math.round((activeSize * 2.4 + 28) * ratio) + "px " + FONT_STACK;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(activeStamp, p.x, p.y);
+      ctx.restore();
+      playPopSound(4);
+      return;
+    }
+    drawing = true;
+    last = p;
+    ctx.strokeStyle = activeColor;
+    ctx.fillStyle = activeColor;
+    ctx.lineWidth = activeSize * ratio;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, (activeSize * ratio) / 2, 0, Math.PI * 2);
+    ctx.fill();
+    if (canvas.setPointerCapture && e.pointerId !== undefined) {
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    }
+  });
+
+  canvas.addEventListener("pointermove", (e) => {
+    if (!drawing || !ctx || activeStamp) return;
+    e.preventDefault();
+    const p = pos(e);
+    ctx.beginPath();
+    ctx.moveTo(last.x, last.y);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+    last = p;
+  });
+
+  const stopDraw = () => { drawing = false; };
+  canvas.addEventListener("pointerup", stopDraw);
+  canvas.addEventListener("pointercancel", stopDraw);
+  canvas.addEventListener("pointerleave", stopDraw);
+  canvas.addEventListener("touchstart", (e) => e.preventDefault(), { passive: false });
+  canvas.addEventListener("touchmove", (e) => e.preventDefault(), { passive: false });
+  window.addEventListener("resize", resize);
+  setTimeout(resize, 30);
+  setTimeout(resize, 320);
+
+  const row = el("div", "row");
+  const undoBtn = el("button", "btn ghost", "↩️ Undo");
+  undoBtn.setAttribute("aria-label", "Undo last stroke");
+  undoBtn.addEventListener("click", () => {
+    if (!ctx || !history.length) return;
+    ctx.putImageData(history.pop(), 0, 0);
+  });
+
+  const clearBtn = el("button", "btn pink", "🧽 Clear");
+  clearBtn.setAttribute("aria-label", "Clear the drawing pad");
+  clearBtn.addEventListener("click", () => {
+    if (!ctx) return;
+    pushHistory();
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  });
+
+  const saveBtn = el("button", "btn green", "💾 Save Picture");
+  saveBtn.setAttribute("aria-label", "Save drawing as image");
+  saveBtn.addEventListener("click", () => {
+    try {
+      const a = document.createElement("a");
+      a.download = "little-learners-art.png";
+      a.href = canvas.toDataURL("image/png");
+      a.click();
+      addStar(1);
+      confetti();
+      toast("Picture saved! ⭐");
+    } catch (e) {
+      toast("Could not save image");
+    }
+  });
+
+  row.appendChild(undoBtn);
+  row.appendChild(clearBtn);
+  row.appendChild(saveBtn);
+  panel.appendChild(row);
+  content.appendChild(panel);
+}
+
+/* ---------------------------------------------------------
    15. ROUTER
    --------------------------------------------------------- */
 
@@ -2574,10 +3219,14 @@ const SCREENS = {
   english: renderAlphabetGame,
   nepali: renderNepaliAlphabetGame,
   numbers: renderNumberGame,
+  colors: renderColorsGame,
+  animals: renderAnimalsGame,
   match: renderMatchingGame,
+  memory: renderMemoryGame,
   ewords: renderEnglishWordGame,
   nwords: renderNepaliWordGame,
   shapes: renderShapesGame,
+  draw: renderDrawingPad,
   solar: renderSolarGame,
   settings: renderSettings,
 };

@@ -7,13 +7,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Offline toddler learning games: object finder, English alphabet, नेपाली वर्णमाला, numbers 1-10, matching, and first words.",
+          "Offline toddler learning games: object finder, English alphabet, नेपाली वर्णमाला, numbers 1-10, shapes, colors, animals, memory flip, and coloring pad.",
       },
       { property: "og:title", content: "Little Learners — Toddler Learning Games" },
       {
         property: "og:description",
         content:
-          "Colorful offline games for toddlers: objects, letters, Devanagari, numbers, matching and first words.",
+          "Colorful offline games for toddlers: objects, letters, Devanagari, numbers, shapes, colors, animals, memory flip, and coloring pad.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
